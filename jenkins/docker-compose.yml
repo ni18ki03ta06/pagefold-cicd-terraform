@@ -1,0 +1,16 @@
+# Run Jenkins in Docker: `docker compose up -d` from this folder.
+# UI: http://localhost:8080
+# Admin password: docker exec pagefold-jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+services:
+  jenkins:
+    image: jenkins/jenkins:lts
+    container_name: pagefold-jenkins
+    ports:
+      - "8080:8080"
+      - "50000:50000"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+    restart: unless-stopped
+
+volumes:
+  jenkins_home:
