@@ -16,7 +16,6 @@ GitHub -> Jenkins (Checkout -> Build/Validate -> Test -> Deploy via SSH) -> EC2 
 | Jenkinsfile | CI/CD pipeline definition |
 | terraform/ | main.tf, variables.tf, outputs.tf, terraform.tfvars |
 | jenkins/docker-compose.yml | Optional: run Jenkins in Docker |
-| ANTIGRAVITY_PROMPT.md | Instructions for the AI agent to finish the remaining work |
 
 ## Run order
 1. `ssh-keygen -t rsa -b 4096 -f cicd-key` (project root, no passphrase)

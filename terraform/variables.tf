@@ -1,13 +1,13 @@
 variable "aws_region" {
   description = "AWS region where the infrastructure will be created"
   type        = string
-  default     = "ap-south-1"
+  default     = "ap-southeast-2"
 }
 
 variable "instance_type" {
   description = "EC2 instance type"
   type        = string
-  default     = "t2.micro"
+  default     = "t3.micro"
 }
 
 variable "public_key_path" {
